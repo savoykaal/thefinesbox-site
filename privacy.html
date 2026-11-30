@@ -11,7 +11,7 @@
     <main>
       <p><a href="/">The Fines Box</a> · <a href="privatliv.html" lang="da">Dansk</a></p>
       <h1>Privacy policy</h1>
-      <p class="muted">For the app The Fines Box. Last changed 19 November 2026.</p>
+      <p class="muted">For the app The Fines Box. Last changed 30 November 2026.</p>
 
       <h2>Who is responsible</h2>
       <p>The Fines Box is made and run by ShieldCastle Labs (Søren Børsting Skjoldborg), Denmark, who is the data controller. Write to
@@ -46,7 +46,8 @@
           (yourself, by a coach, or automatically 1 hour before when you're picked or signed up),
           and whether you're exempt from the fee per session or the season fee. If the team has
           switched on automatic fines, a late cancellation or a no-show can become a fine proposal
-          to the team's fines judges.</li>
+          to the team's fines judges. If a coach imports the team's fixture list from DBU or DGI,
+          we keep each match's number there and the link to the team's page.</li>
         <li><strong>Events:</strong> the team's events (e.g. a summer party), who has signed up,
           and the price booked on those who came. If you ask to come after the sign-up deadline,
           the team's organisers (admins, coaches and treasurers) see your request and any
@@ -123,16 +124,23 @@
       <p>When you pay with MobilePay you leave the app. MobilePay handles the payment under its
         own terms, and the person who owns the team's MobilePay box or number sees your name and phone
         number there, as with any MobilePay payment.</p>
+      <p>When a coach imports the team's fixture list, our server fetches the team's public page
+        on dbu.dk or minidraet.dgi.dk. We take only the matches: date, time, opponent, venue and
+        its address. Never referees, line-ups or other people, and DBU and DGI learn nothing
+        about you.</p>
       <p>We use these suppliers (data processors):</p>
       <ul>
         <li><strong>Supabase</strong> – database, login and images. Servers in Ireland (EU).</li>
         <li><strong>Resend</strong> – sends login codes by email. Sent from Ireland (EU).</li>
         <li><strong>Expo</strong> (USA) – delivers app updates, and passes notifications on to
-          Apple. Sees your phone's IP address and the app's version when the app checks for an
+          Apple and Google. Sees your phone's IP address and the app's version when the app checks for an
           update, and a notification's text and push address when it's sent.</li>
         <li><strong>Sentry</strong> – crash reports. Servers in Germany (EU).</li>
         <li><strong>Apple and Google</strong> – login, only if you choose to log in with them.
-          Apple also delivers notifications to your iPhone.</li>
+          Apple also delivers notifications to your iPhone, and Google (Firebase Cloud Messaging)
+          to your Android phone. On Android, scanning a team's QR code uses Google's ML Kit, which
+          sends Google usage numbers (phone model, Android and app version, an id for the
+          installation, speed and errors), never the picture or the code.</li>
         <li><strong>GitHub</strong> (USA) – shows this website, and keeps an encrypted backup of the
           database each night for 30 days. GitHub can't read it.</li>
       </ul>
