@@ -366,6 +366,17 @@ p { margin: 0; }
 .tile svg { grid-row: span 2; width: 26px; height: 26px; color: var(--accent); margin-top: 2px; }
 .tile b { font-weight: 800; }
 .tile p { font-size: 15px; color: var(--muted); }
+.section.feedback { background: var(--surface); }
+.fb-grid { margin-top: 32px; display: grid; gap: 14px; max-width: 900px; }
+@media (min-width: 700px) { .fb-grid { grid-template-columns: repeat(2, 1fr); } }
+.tile.fb { background: var(--bg); align-content: start; }
+.fb-button {
+  grid-column: 2; justify-self: start; margin-top: 12px; padding: 10px 18px; border-radius: 999px;
+  background: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 15px; text-decoration: none;
+}
+.fb-button:hover { background: #18663A; }
+.fb-note { margin-top: 20px; font-size: 15px; color: var(--muted); max-width: 62ch; }
+.fb-note a { color: var(--accent); font-weight: 700; }
 .faq { margin-top: 28px; display: grid; gap: 10px; max-width: 760px; }
 .faq details { background: var(--surface); border-radius: 16px; padding: 4px 18px; }
 .faq summary { cursor: pointer; font-weight: 800; padding: 14px 0; }
