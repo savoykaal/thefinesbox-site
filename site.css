@@ -55,6 +55,8 @@ p { margin: 0; }
 .brand svg { width: 34px; height: 34px; border-radius: 9px; }
 .nav .lang { margin-left: auto; font-size: 15px; font-weight: 700; text-decoration: none; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); }
 .nav .lang:hover { background: var(--surface); }
+.nav .login { font-size: 15px; font-weight: 700; text-decoration: none; padding: 6px 14px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); border: 1px solid var(--accent); }
+.nav .login:hover { background: #18663A; }
 
 /* ---------- Hero ---------- */
 .hero .wrap { display: grid; gap: 40px; padding: 24px 0 56px; align-items: center; }
