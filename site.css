@@ -357,6 +357,10 @@ p { margin: 0; }
 .paycard .alt { margin-top: 10px; text-align: center; }
 
 .store img { height: 54px; width: auto; }
+.play-link {
+  display: inline-flex; align-items: center; height: 54px; padding: 0 20px; border-radius: 10px;
+  background: var(--ink); color: var(--bg); font-size: 16px; font-weight: 800; text-decoration: none;
+}
 
 /* ---------- Trust, questions ---------- */
 .trust-grid { margin-top: 32px; display: grid; gap: 14px; }
